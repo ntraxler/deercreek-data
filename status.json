@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T21:35:07-08:00",
+  "generated_at": "2026-12-08T22:05:07-08:00",
   "sensor_url": "https://www.sacflood.org/sensor/?site=&site_id=1133&device=&device_id=7",
   "site": "Scott Road / Deer Creek Crossing (Sacramento County ALERT site 1133)",
   "ok": true,
   "error": null,
-  "reading_ft": 158.92,
-  "reading_time": "2026-12-08T21:00:00-08:00",
-  "reading_age_minutes": 35,
-  "change_6h_ft": -0.12,
+  "reading_ft": 158.9,
+  "reading_time": "2026-12-08T22:00:00-08:00",
+  "reading_age_minutes": 5,
+  "change_6h_ft": -0.13,
   "monitor_stage_ft": 160.87,
   "flood_stage_ft": 161.87,
   "level": "normal",
-  "summary": "158.92 ft at 9 PM \u2014 2.95 ft below Flood Stage, down 0.12 ft in 6 h."
+  "summary": "158.90 ft at 10 PM \u2014 2.97 ft below Flood Stage, down 0.13 ft in 6 h."
 }
